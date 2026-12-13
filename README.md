@@ -59,11 +59,11 @@ The following images document the circuit design, wiring reference, and actual l
 
 ## Testing and Results
 
-The project underwent physical assembly and laboratory testing using the available electrical control panel and pneumatic components. The group prepared the electrical connections based on the developed wiring reference and assembled the control setup.
+The system underwent physical assembly and laboratory testing using the available electrical control panel and pneumatic components. The electrical control circuit was successfully operated, with the push buttons, proximity sensors, timers, and relays responding as intended according to the programmed sequence.
 
-During the laboratory activity, the air compressor was unavailable, preventing the pneumatic cylinders from operating through compressed air. To continue demonstrating the intended process, the cylinders were manually moved to represent the positioning, clamping, and egg placement sequence.
+However, the air compressor was unavailable during the laboratory activity, preventing the pneumatic cylinders from operating through compressed air. To demonstrate the intended process sequence, the cylinders were manually moved to represent the positioning, clamping, and egg placement operations.
 
-Despite this limitation, the activity provided practical experience in electrical control wiring, electropneumatic circuit assembly, component identification, and sequential operation. The experience also highlighted the importance of having the necessary pneumatic supply when implementing an electropneumatic system.
+Despite this limitation, the group successfully verified the electrical control circuit and gained practical experience in electrical wiring, electropneumatic system assembly, component integration, and sequential control. Full pneumatic operation remains subject to testing with an adequate compressed air supply.
 
 ## Future Improvements
 
