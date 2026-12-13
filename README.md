@@ -51,11 +51,11 @@ The following images document the circuit design, wiring reference, and actual l
 
 ### 2. Electrical Wiring Reference
 
-![Electropneumatic Circuit Design](https://github.com/earljasperendaya/egg-tray-loading-system/blob/57ebe13a3dc60f9ec90007db9b8021e73ec66fc6/images/Electropneumatic_Circuit/Working_Wiring_Reference.jpg)
+![Electrical Wiring Reference](https://github.com/earljasperendaya/egg-tray-loading-system/blob/57ebe13a3dc60f9ec90007db9b8021e73ec66fc6/images/Electropneumatic_Circuit/Working_Wiring_Reference.jpg)
 
 ### 3. Actual Laboratory Implementation
 
-![Electropneumatic Circuit Design]()
+![Actual Laboratory Implementation](https://github.com/earljasperendaya/egg-tray-loading-system/blob/a5c85efd7232557157b16a1ba9c93583b78f341a/images/System_Implementation/Actual_Control_Panel.jpg)
 
 ## Testing and Results
 
