@@ -47,7 +47,7 @@ The following images document the circuit design, wiring reference, and actual l
 
 ### 1. Electropneumatic Circuit Design – FluidSIM
 
-![Electropneumatic Circuit Design]()
+![Electropneumatic Circuit Design](https://github.com/earljasperendaya/egg-tray-loading-system/blob/2b5bd0c4c526882ccd687623cdd4c2cae50dc495/images/Electrical_Wiring/FluidSIM_Circuit.png)
 
 ### 2. Electrical Wiring Reference
 
