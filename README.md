@@ -5,17 +5,17 @@ Electropneumatic Egg Tray Loading System designed using FluidSIM, featuring thre
 
 ## Project Overview
 
-This project involves the design and development of an electropneumatic egg tray loading system using a three-cylinder sequential control process. It was developed as a group final project in 2026, focusing on the application of pneumatic actuators, proximity sensors, timers, and electrical control circuits to simulate an automated egg placement operation.
+This project involves the design and physical assembly of an electropneumatic egg tray loading system using a three-cylinder sequential control process. Developed as a group final project in 2026, it applies pneumatic actuators, proximity sensors, timers, and electrical control circuits to simulate an automated egg placement operation.
 
-The system uses three pneumatic cylinders to perform egg positioning, tray clamping, and egg placement. FluidSIM was used to design and simulate the electropneumatic circuit, while an electrical wiring diagram was developed to support the implementation of the control system using the available laboratory components.
+FluidSIM was used to design and simulate the electropneumatic circuit, while an electrical wiring diagram served as a reference for the physical assembly of the control panel. The group successfully assembled the electrical control panel and connected the available laboratory components. However, due to the unavailability of an air compressor during the laboratory activity, the pneumatic cylinders were manually operated to demonstrate and continue the intended loading sequence.
 
 ## Project Objectives
 
 - Design an electropneumatic system for an egg tray loading operation.
 - Develop a sequential control process using three pneumatic cylinders.
 - Integrate proximity sensors and timer-based control into the operating sequence.
-- Implement cycle counting to monitor the number of completed loading operations.
-- Develop an electrical wiring diagram based on the available laboratory components.
+- Implement cycle counting to monitor the number of loading operations.
+- Develop an electrical wiring diagram and assemble the control circuit using available laboratory components.
 - Apply pneumatic and electrical control principles to an automated loading process.
 
 ## My Contributions
@@ -23,15 +23,54 @@ The system uses three pneumatic cylinders to perform egg positioning, tray clamp
 As a member of the project group, my primary contributions included:
 
 - Designing the electropneumatic circuit using FluidSIM.
-- Developing the electrical wiring diagram for the control system.
+- Developing the electrical wiring diagram used as a reference during physical assembly.
 - Planning the circuit connections based on the available components in the laboratory electrical panel.
-- Applying sequential control principles involving three pneumatic cylinders.
-- Incorporating proximity sensor inputs, timer-based sequencing, and cycle-counting functions into the system design.
+- Assisting in the physical wiring and assembly of the electrical control panel.
+- Applying sequential control principles involving three pneumatic cylinders, proximity sensors, timer-based sequencing, and cycle counting.
 
 ## Technologies Used
 
 - **Circuit Design and Simulation:** FluidSIM
-- **Pneumatic Control:** Pneumatic Cylinders, 5/2-Way Directional Control Valves
+- **Pneumatic Control:** Pneumatic Cylinders, Directional Control Valves
 - **Electrical Control:** Relays, Push Buttons, Electrical Wiring
 - **Sensors:** Proximity Sensors
 - **Control Functions:** Timer-Based Sequencing, Cycle Counting, Emergency Stop
+- **Physical Implementation:** Laboratory Electrical Control Panel and Pneumatic Components
+
+## Physical Implementation and Circuit Documentation
+
+The project was physically assembled using the available laboratory electrical control panel and pneumatic components. The electrical connections were prepared using a wiring diagram as a working reference during assembly.
+
+Although the group successfully assembled the setup, the air compressor was unavailable during the laboratory activity. As a result, the pneumatic cylinders were manually moved to demonstrate and continue the intended loading sequence instead of operating through compressed air.
+
+The following images document the circuit design, wiring reference, and actual laboratory setup.
+
+### 1. Electropneumatic Circuit Design – FluidSIM
+
+*Insert the FluidSIM electropneumatic circuit diagram here.*
+
+### 2. Electrical Wiring Reference
+
+*Insert the working wiring diagram used during the physical assembly. This diagram served as a practical reference for identifying and connecting the available components.*
+
+### 3. Actual Laboratory Implementation
+
+*Insert the photograph of the assembled electrical control panel and connected components here.*
+
+## Testing and Results
+
+The project underwent physical assembly and laboratory testing using the available electrical control panel and pneumatic components. The group prepared the electrical connections based on the developed wiring reference and assembled the control setup.
+
+During the laboratory activity, the air compressor was unavailable, preventing the pneumatic cylinders from operating through compressed air. To continue demonstrating the intended process, the cylinders were manually moved to represent the positioning, clamping, and egg placement sequence.
+
+Despite this limitation, the activity provided practical experience in electrical control wiring, electropneumatic circuit assembly, component identification, and sequential operation. The experience also highlighted the importance of having the necessary pneumatic supply when implementing an electropneumatic system.
+
+## Future Improvements
+
+Several improvements could be considered to enhance the system's operation and implementation:
+
+- **Compressed Air Integration:** Connect a suitable air compressor to enable automatic operation of the pneumatic cylinders.
+- **Improved Physical Documentation:** Prepare a complete and organized electrical wiring diagram based on the final assembled control panel.
+- **Enhanced System Automation:** Improve the coordination of the three pneumatic cylinders to achieve a consistent and repeatable loading sequence.
+- **Safety Improvements:** Incorporate additional safety measures and monitoring functions for the pneumatic and electrical control systems.
+- **System Performance Evaluation:** Conduct further testing under normal operating conditions to evaluate the consistency, timing, and reliability of the loading process.
