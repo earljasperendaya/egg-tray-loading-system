@@ -47,15 +47,15 @@ The following images document the circuit design, wiring reference, and actual l
 
 ### 1. Electropneumatic Circuit Design – FluidSIM
 
-*Insert the FluidSIM electropneumatic circuit diagram here.*
+![Electropneumatic Circuit Design]()
 
 ### 2. Electrical Wiring Reference
 
-*Insert the working wiring diagram used during the physical assembly. This diagram served as a practical reference for identifying and connecting the available components.*
+![Electropneumatic Circuit Design]()
 
 ### 3. Actual Laboratory Implementation
 
-*Insert the photograph of the assembled electrical control panel and connected components here.*
+![Electropneumatic Circuit Design]()
 
 ## Testing and Results
 
